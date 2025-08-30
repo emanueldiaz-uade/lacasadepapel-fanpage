@@ -1,0 +1,10 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 0; line-height: 1.5; }
+header, footer { background: #878787; color: hashtag#fff; padding: 1px; }
+header img { height: 180px; vertical-align: middle; margin-right: 200px; }
+nav a { color: hashtag#fff; text-decoration: none; margin-right: 12px; }
+nav a:hover { text-decoration: underline; }
+main { padding: 16px; max-width: 900px; margin: auto; }
+img.responsive { max-width: 100%; height: auto; border-radius: 6px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); }
+.card { border: 1px solid hashtag#e5e5e5; padding: 12px; border-radius: 8px; background:hashtag#fafafa; }
+footer { text-align: center; font-size: 0.95rem; }
